@@ -1,2 +1,0 @@
-# mertheblind
-Myself only.
