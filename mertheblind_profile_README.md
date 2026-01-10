@@ -1,23 +1,51 @@
 <div align="center">
 
-  <a href="https://github.com/mertheblind">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=32&duration=3000&pause=1000&color=FFFFFF&center=true&vCenter=true&width=435&lines=Mert.;Backend+Developer.;System+Architect." alt="Typing SVG" />
-  </a>
+# Mert
 
-  <br/>
-  <br/>
+**Backend Developer • System Architect • Full‑Stack Explorer**
 
-  <p>
-    Building scalable backend systems and robust Discord applications.<br/>
-    Quality over quantity.
-  </p>
+---
 
-  <br/>
+Building scalable backend systems, architecting efficient solutions, and crafting elegant web experiences.  
+Focused on **quality over quantity**.
 
-  <!-- Website Button -->
-  <a href="https://mertheblind.social">
-    <img src="https://img.shields.io/badge/Visit_My_Website-000000?style=for-the-badge&logo=github&logoColor=white&border=white" alt="Website" height="40" />
-  </a>
+---
+
+[Portfolio](https://mert.social)
 
 </div>
 
+---
+
+## About Me
+- Passionate about **backend development**, **system architecture**, and **algorithm design**.  
+- Experienced across both **backend** and **frontend** domains, delivering robust Discord applications and modern web projects.  
+- Currently exploring **prompt engineering** and its intersection with AI‑driven development.  
+- Strong believer in clean, maintainable code and scalable solutions.
+
+---
+
+## Tech Stack
+- **Languages & Frameworks**: Node.js, JavaScript, Svelte, TailwindCSS  
+- **Databases**: MongoDB (Mongoose), SQLite  
+- **Core Skills**: Backend systems, system architecture, algorithm design  
+- **Frontend**: Building sleek, responsive, and user‑friendly interfaces
+
+---
+
+## Focus Areas
+- **Discord Development**: Creating advanced bots and applications with scalable infrastructures.  
+- **Web Development**: Designing and building modern, performant websites and applications.  
+- **AI & Prompt Engineering**: Exploring how language models can reshape development workflows.
+
+---
+
+## Portfolio
+Check out my work and projects:  
+👉 [mert.social](https://mert.social)
+
+---
+
+## Personal Statement
+> "I build systems that last, code that scales, and experiences that matter.  
+> Always learning, always improving."
