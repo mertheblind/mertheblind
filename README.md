@@ -42,7 +42,7 @@ Focused on **quality over quantity**.
 
 ## Portfolio
 Check out my work and projects:  
-👉 [mert.social](https://mert.social)
+👉 [heymert.space](https://heymert.space)
 
 ---
 
