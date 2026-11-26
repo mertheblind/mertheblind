@@ -11,7 +11,7 @@ Focused on **quality over quantity**.
 
 ---
 
-[Portfolio](https://mert.social)
+[Portfolio](https://heymert.space)
 
 </div>
 
